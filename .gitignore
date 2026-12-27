@@ -1,0 +1,15 @@
+# Java compiled files
+*.class
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Runtime file storage and downloads
+server_files/
+downloads/
+
+# OS files
+.DS_Store
+Thumbs.db
